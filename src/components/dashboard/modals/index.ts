@@ -1,0 +1,6 @@
+export { NewUserModal } from './NewUserModal'
+export { NewOrderModal } from './NewOrderModal'
+export { NewProductModal } from './NewProductModal'
+export { ReportModal } from './ReportModal'
+export { ReviewsModal } from './ReviewsModal'
+export { SettingsModal } from './SettingsModal'
